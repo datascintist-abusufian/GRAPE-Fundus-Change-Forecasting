@@ -1,0 +1,28 @@
+# GRAPE source files from Figshare (download them yourself; see README)
+GRAPE_official_v1.xlsx
+VF and clinical information*.xlsx
+Colour Fundus Photos*.zip
+ROI images*.zip
+json.rar
+
+# Model weights and caches
+*.pth
+*.pt
+*.safetensors
+.cache/
+hf_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
