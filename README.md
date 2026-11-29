@@ -48,3 +48,43 @@ The original [GRAPE v1 data](https://doi.org/10.6084/m9.figshare.c.6406319.v1) a
 Scripts resolve their inputs relative to the script directory and write numbered outputs there. Keep the scripts, source archives, and derived files together. Use the archive names expected by Steps 11 and 20, or update those paths for your downloads. The workflow was run in Windows PowerShell. It requires Python with NumPy, SciPy, openpyxl, Pillow, Matplotlib, OpenCV, PyTorch, torchvision, timm and huggingface_hub. The annotation scripts use Windows `tar.exe` to read `json.rar`. Step 13 downloads the [RETFound colour fundus checkpoint](https://huggingface.co/bitfount/RETFound_MAE) when needed.
 
 For the longitudinal experiment, use the supplied cohort and embeddings to start at Step 18, then run Steps 19–24 in order. Steps 18–23 also require the original colour fundus photographs, ROI archives, and JSON annotations from Figshare.
+
+### Setup
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python 18_audit_longitudinal_fundus.py
+```
+
+On Linux or macOS, install `bsdtar` (libarchive) and change `"tar.exe"` to `"bsdtar"` in `20_audit_grape_contours.py` so `json.rar` can be read.
+
+### Source files expected in the repository folder
+
+These files are not included. Download them from Figshare and place them next to the scripts.
+
+| File | Used by | Notes |
+| --- | --- | --- |
+| `VF and clinical information*.xlsx` | Step 01 | Checked against the Figshare API |
+| `GRAPE_official_v1.xlsx` | Steps 02–04, 11, 14–15 | Written by Step 02 from the Figshare workbook |
+| `Colour Fundus Photos*.zip` | Steps 11–13, 18–23 | Original colour fundus photographs |
+| `ROI images*.zip` | Steps 11–13, 18–23 | Optic nerve head crops |
+| `json.rar` | Steps 20–23 | Disc and cup contour annotations |
+
+## Citation
+
+If you refer to this work, please cite this repository (see [`CITATION.cff`](CITATION.cff), or use **Cite this repository** on GitHub) and the GRAPE data descriptor:
+
+> Huang X, Kong X, Shen Z, Jin K, Ye J. GRAPE: A multi-modal dataset of longitudinal follow-up visual field and fundus images for glaucoma management. *Scientific Data*. 2023. https://doi.org/10.1038/s41597-023-02424-4
+
+## Licence
+
+Copyright © 2026 Md Abu Sufian. All rights reserved. The repository is shared for viewing and academic review; reuse requires written permission. See [`LICENSE`](LICENSE). GRAPE data and the RETFound checkpoint remain under their own terms.
+
+This is research code. It is not a medical device and must not be used for clinical decisions.
+
+## Author
+
+**Md Abu Sufian**, PhD researcher in Computer Science, University of East London  
+[abusufian.dev](https://abusufian.dev) · [ORCID 0009-0007-3503-6942](https://orcid.org/0009-0007-3503-6942) · [Google Scholar](https://scholar.google.com/citations?user=8ozStcUAAAAJ)
