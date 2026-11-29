@@ -1,0 +1,15 @@
+# Python packages used by scripts 01–24.
+# Install with: pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+openpyxl>=3.1
+Pillow>=10.0
+matplotlib>=3.7
+opencv-python>=4.8
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+huggingface_hub>=0.20
+
+# Not installed by pip: Steps 20–23 call the system `tar.exe` (Windows bsdtar)
+# to read json.rar. On Linux or macOS use bsdtar from libarchive instead.
