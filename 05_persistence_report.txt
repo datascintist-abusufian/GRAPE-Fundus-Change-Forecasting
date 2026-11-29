@@ -1,0 +1,13 @@
+Visit 3 persistence forecast evaluated at visit 4
+Fold 1: 18 patients, 33 eyes
+Fold 2: 18 patients, 33 eyes
+Fold 3: 19 patients, 33 eyes
+Fold 4: 18 patients, 32 eyes
+Fold 5: 18 patients, 32 eyes
+Patient-weighted measurable-target MAE: 3.5564 dB
+Patients contributing to MAE: 91/91
+Measurable target cells: 9138
+Below-range detection counts: TP=281, FP=118, FN=198, TN=9020
+Below-range sensitivity: 0.5866
+Below-range specificity: 0.9871
+Below-range precision: 0.7043

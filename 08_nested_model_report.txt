@@ -1,0 +1,26 @@
+Nested patient-fold evaluation
+Lower MAE is better.
+persistence: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871 | precision=0.7043
+uniform: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871 | precision=0.7043
+fixed_graph: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871 | precision=0.7043
+adaptive_graph: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871 | precision=0.7043
+Adaptive minus persistence: +0.0000 dB | lower MAE for 0/91 patients
+Adaptive minus uniform: +0.0000 dB | lower MAE for 0/91 patients
+Adaptive minus fixed_graph: +0.0000 dB | lower MAE for 0/91 patients
+
+Selected (trend strength, graph mix) by outer fold:
+Fold 1 | uniform: (0, 0)
+Fold 1 | fixed_graph: (0, 0)
+Fold 1 | adaptive_graph: (0, 0)
+Fold 2 | uniform: (0, 0)
+Fold 2 | fixed_graph: (0, 0)
+Fold 2 | adaptive_graph: (0, 0)
+Fold 3 | uniform: (0, 0)
+Fold 3 | fixed_graph: (0, 0)
+Fold 3 | adaptive_graph: (0, 0)
+Fold 4 | uniform: (0, 0)
+Fold 4 | fixed_graph: (0, 0)
+Fold 4 | adaptive_graph: (0, 0)
+Fold 5 | uniform: (0, 0)
+Fold 5 | fixed_graph: (0, 0)
+Fold 5 | adaptive_graph: (0, 0)

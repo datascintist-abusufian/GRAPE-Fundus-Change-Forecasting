@@ -1,0 +1,7 @@
+Training-only graphs of co-changing visual field locations
+Fold 1: 73 training patients, 138 edges, 0 isolated locations, 1 components, median edge correlation=0.551
+Fold 2: 73 training patients, 133 edges, 0 isolated locations, 1 components, median edge correlation=0.563
+Fold 3: 72 training patients, 140 edges, 0 isolated locations, 1 components, median edge correlation=0.519
+Fold 4: 73 training patients, 135 edges, 0 isolated locations, 1 components, median edge correlation=0.555
+Fold 5: 73 training patients, 139 edges, 0 isolated locations, 1 components, median edge correlation=0.535
+Pairwise edge overlap (Jaccard): min=0.681, median=0.770, max=0.810

@@ -1,0 +1,9 @@
+Three-visit independent pointwise linear trend
+Patients: 91 | Eyes: 163 | Locations: 59
+Patient-weighted measurable-target MAE: 4.6466 dB
+Paired MAE difference (trend minus persistence): +1.0903 dB
+Patients with lower trend MAE: 3/91
+Below-range detection counts: TP=303, FP=253, FN=176, TN=8885
+Below-range sensitivity: 0.6326
+Below-range specificity: 0.9723
+Below-range precision: 0.5450

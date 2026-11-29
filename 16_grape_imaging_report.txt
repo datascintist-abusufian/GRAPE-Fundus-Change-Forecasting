@@ -1,0 +1,9 @@
+GRAPE imaging contrasts with mandatory adjustment
+Positive differences indicate higher error for the first model.
+Intervals use 20,000 paired patient resamples of out-of-fold scores.
+Full photo vs perimetry: +0.0014 dB [-0.0006, +0.0037] | lower/tied/higher=46/0/45
+Crop vs perimetry: +0.0009 dB [-0.0002, +0.0019] | lower/tied/higher=39/0/52
+Crop vs full photo: -0.0006 dB [-0.0030, +0.0016] | lower/tied/higher=43/0/48
+Perimetry vs persistence: +0.0168 dB [+0.0129, +0.0207] | lower/tied/higher=8/0/83
+Full photo vs persistence: +0.0183 dB [+0.0136, +0.0228] | lower/tied/higher=7/0/84
+Crop vs persistence: +0.0177 dB [+0.0134, +0.0219] | lower/tied/higher=7/0/84

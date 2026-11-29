@@ -1,0 +1,6 @@
+Crop localisation outcomes: {'pass': 64}
+Pairs with both crops localised: 64/64
+Patients represented: 39/39
+OD median of pair-level median absolute distances: 1.97 px
+OC median of pair-level median absolute distances: 3.25 px
+Saved the signed boundary map for the median registration-error pair.

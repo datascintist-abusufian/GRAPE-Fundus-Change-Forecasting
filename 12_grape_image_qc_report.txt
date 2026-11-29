@@ -1,0 +1,13 @@
+Selected image pairs: 163
+Fully decodable image pairs: 163/163
+Image lag relative to visit 3 (years): min=0.000, median=0.992, max=3.391
+Selected image visit counts: {1: 83, 2: 24, 3: 56}
+full: decoded 163/163 | modes: {'RGB': 163}
+full: five most common dimensions: [((1556, 1556), 81), ((2136, 2136), 74), ((1611, 1611), 8)]
+roi: decoded 163/163 | modes: {'RGB': 163}
+roi: five most common dimensions: [((453, 453), 81), ((565, 566), 23), ((566, 566), 20), ((566, 565), 18), ((565, 565), 13)]
+Fold 1: 33/33 decodable pairs
+Fold 2: 33/33 decodable pairs
+Fold 3: 33/33 decodable pairs
+Fold 4: 32/32 decodable pairs
+Fold 5: 32/32 decodable pairs

@@ -1,0 +1,77 @@
+Baseline visual field headers, row 2:
+20=0 | 21=1 | 22=2 | 23=3 | 24=4 | 25=5 | 26=6 | 27=7 | 28=8 | 29=9 | 30=10 | 31=11 | 32=12 | 33=13 | 34=14 | 35=15 | 36=16 | 37=17 | 38=18 | 39=19 | 40=20 | 41=21 | 42=22 | 43=23 | 44=24 | 45=25 | 46=26 | 47=27 | 48=28 | 49=29 | 50=30 | 51=31 | 52=32 | 53=33 | 54=34 | 55=35 | 56=36 | 57=37 | 58=38 | 59=39 | 60=40 | 61=41 | 62=42 | 63=43 | 64=44 | 65=45 | 66=46 | 67=47 | 68=48 | 69=49 | 70=50 | 71=51 | 72=52 | 73=53 | 74=54 | 75=55 | 76=56 | 77=57 | 78=58 | 79=59 | 80=60
+Follow-up visual field headers, row 2:
+9=0 | 10=1 | 11=2 | 12=3 | 13=4 | 14=5 | 15=6 | 16=7 | 17=8 | 18=9 | 19=10 | 20=11 | 21=12 | 22=13 | 23=14 | 24=15 | 25=16 | 26=17 | 27=18 | 28=19 | 29=20 | 30=21 | 31=22 | 32=23 | 33=24 | 34=25 | 35=26 | 36=27 | 37=28 | 38=29 | 39=30 | 40=31 | 41=32 | 42=33 | 43=34 | 44=35 | 45=36 | 46=37 | 47=38 | 48=39 | 49=40 | 50=41 | 51=42 | 52=43 | 53=44 | 54=45 | 55=46 | 56=47 | 57=48 | 58=49 | 59=50 | 60=51 | 61=52 | 62=53 | 63=54 | 64=55 | 65=56 | 66=57 | 67=58 | 68=59 | 69=60
+
+Visual field headers match position by position: True
+Identical Baseline and visit 1 visual field blocks: 263/263
+Visit 1 raw intervals: min=0, median=0, max=0 years
+Visit 1 raw intervals equal to zero: 263
+
+Eyes with visits 1 through 4: 163
+Patients with an eligible eye: 91
+Eyes with strictly increasing intervals across visits 1–4: 163
+Raw interval difference, visit 4 minus visit 3: min=0.424727, median=0.592998, max=2.20323 years
+
+Visual field column audit for visits 1–4 in the candidate cohort:
+09 0 | numeric=652/652 | blank=0 | min=-1, median=28, max=35 | zeros=0 | negatives=6 | other tokens={}
+10 1 | numeric=652/652 | blank=0 | min=-1, median=28, max=34 | zeros=3 | negatives=5 | other tokens={}
+11 2 | numeric=652/652 | blank=0 | min=-1, median=27, max=34 | zeros=0 | negatives=12 | other tokens={}
+12 3 | numeric=652/652 | blank=0 | min=-1, median=27, max=34 | zeros=0 | negatives=18 | other tokens={}
+13 4 | numeric=652/652 | blank=0 | min=-1, median=27, max=34 | zeros=0 | negatives=5 | other tokens={}
+14 5 | numeric=652/652 | blank=0 | min=-1, median=27, max=33 | zeros=1 | negatives=4 | other tokens={}
+15 6 | numeric=652/652 | blank=0 | min=-1, median=27, max=34 | zeros=0 | negatives=10 | other tokens={}
+16 7 | numeric=652/652 | blank=0 | min=-1, median=26, max=33 | zeros=0 | negatives=11 | other tokens={}
+17 8 | numeric=652/652 | blank=0 | min=-1, median=27, max=33 | zeros=1 | negatives=7 | other tokens={}
+18 9 | numeric=652/652 | blank=0 | min=-1, median=27, max=33 | zeros=0 | negatives=3 | other tokens={}
+19 10 | numeric=652/652 | blank=0 | min=-1, median=25, max=31 | zeros=2 | negatives=9 | other tokens={}
+20 11 | numeric=652/652 | blank=0 | min=-1, median=25, max=33 | zeros=6 | negatives=2 | other tokens={}
+21 12 | numeric=652/652 | blank=0 | min=-1, median=25, max=33 | zeros=7 | negatives=8 | other tokens={}
+22 13 | numeric=652/652 | blank=0 | min=-1, median=25, max=32 | zeros=3 | negatives=31 | other tokens={}
+23 14 | numeric=652/652 | blank=0 | min=-1, median=26, max=34 | zeros=4 | negatives=8 | other tokens={}
+24 15 | numeric=652/652 | blank=0 | min=-1, median=26, max=34 | zeros=7 | negatives=13 | other tokens={}
+25 16 | numeric=652/652 | blank=0 | min=-1, median=24, max=31 | zeros=0 | negatives=44 | other tokens={}
+26 17 | numeric=652/652 | blank=0 | min=-1, median=25, max=33 | zeros=7 | negatives=13 | other tokens={}
+27 18 | numeric=652/652 | blank=0 | min=-1, median=26, max=33 | zeros=2 | negatives=7 | other tokens={}
+28 19 | numeric=652/652 | blank=0 | min=-1, median=24, max=31 | zeros=3 | negatives=24 | other tokens={}
+29 20 | numeric=652/652 | blank=0 | min=-1, median=26, max=33 | zeros=4 | negatives=6 | other tokens={}
+30 21 | numeric=652/652 | blank=0 | min=-1, median=-1, max=-1 | zeros=0 | negatives=652 | other tokens={}
+31 22 | numeric=652/652 | blank=0 | min=-1, median=24, max=30 | zeros=0 | negatives=19 | other tokens={}
+32 23 | numeric=652/652 | blank=0 | min=-1, median=23, max=32 | zeros=1 | negatives=24 | other tokens={}
+33 24 | numeric=652/652 | blank=0 | min=-1, median=22, max=31 | zeros=2 | negatives=38 | other tokens={}
+34 25 | numeric=652/652 | blank=0 | min=-1, median=23, max=30 | zeros=1 | negatives=50 | other tokens={}
+35 26 | numeric=652/652 | blank=0 | min=-1, median=22, max=32 | zeros=0 | negatives=50 | other tokens={}
+36 27 | numeric=652/652 | blank=0 | min=-1, median=21, max=32 | zeros=3 | negatives=66 | other tokens={}
+37 28 | numeric=652/652 | blank=0 | min=-1, median=23, max=30 | zeros=7 | negatives=65 | other tokens={}
+38 29 | numeric=652/652 | blank=0 | min=-1, median=21, max=30 | zeros=2 | negatives=51 | other tokens={}
+39 30 | numeric=652/652 | blank=0 | min=-1, median=21, max=31 | zeros=5 | negatives=36 | other tokens={}
+40 31 | numeric=652/652 | blank=0 | min=-1, median=23, max=31 | zeros=2 | negatives=25 | other tokens={}
+41 32 | numeric=652/652 | blank=0 | min=-1, median=-1, max=-1 | zeros=0 | negatives=652 | other tokens={}
+42 33 | numeric=652/652 | blank=0 | min=-1, median=23, max=33 | zeros=3 | negatives=11 | other tokens={}
+43 34 | numeric=652/652 | blank=0 | min=-1, median=22, max=31 | zeros=1 | negatives=10 | other tokens={}
+44 35 | numeric=652/652 | blank=0 | min=-1, median=23, max=30 | zeros=3 | negatives=23 | other tokens={}
+45 36 | numeric=652/652 | blank=0 | min=-1, median=22, max=31 | zeros=0 | negatives=19 | other tokens={}
+46 37 | numeric=652/652 | blank=0 | min=-1, median=23, max=30 | zeros=2 | negatives=27 | other tokens={}
+47 38 | numeric=652/652 | blank=0 | min=-1, median=23, max=29 | zeros=6 | negatives=41 | other tokens={}
+48 39 | numeric=652/652 | blank=0 | min=-1, median=21, max=31 | zeros=2 | negatives=44 | other tokens={}
+49 40 | numeric=652/652 | blank=0 | min=-1, median=21, max=29 | zeros=0 | negatives=60 | other tokens={}
+50 41 | numeric=652/652 | blank=0 | min=-1, median=21, max=31 | zeros=0 | negatives=60 | other tokens={}
+51 42 | numeric=652/652 | blank=0 | min=-1, median=22, max=30 | zeros=6 | negatives=62 | other tokens={}
+52 43 | numeric=652/652 | blank=0 | min=-1, median=20, max=30 | zeros=2 | negatives=67 | other tokens={}
+53 44 | numeric=652/652 | blank=0 | min=-1, median=19.5, max=30 | zeros=1 | negatives=77 | other tokens={}
+54 45 | numeric=652/652 | blank=0 | min=-1, median=19, max=27 | zeros=6 | negatives=73 | other tokens={}
+55 46 | numeric=652/652 | blank=0 | min=-1, median=20, max=29 | zeros=0 | negatives=45 | other tokens={}
+56 47 | numeric=652/652 | blank=0 | min=-1, median=21, max=29 | zeros=2 | negatives=47 | other tokens={}
+57 48 | numeric=652/652 | blank=0 | min=-1, median=21, max=29 | zeros=8 | negatives=36 | other tokens={}
+58 49 | numeric=652/652 | blank=0 | min=-1, median=21, max=30 | zeros=2 | negatives=24 | other tokens={}
+59 50 | numeric=652/652 | blank=0 | min=-1, median=21, max=28 | zeros=2 | negatives=22 | other tokens={}
+60 51 | numeric=652/652 | blank=0 | min=-1, median=22, max=30 | zeros=0 | negatives=16 | other tokens={}
+61 52 | numeric=652/652 | blank=0 | min=-1, median=24, max=29 | zeros=3 | negatives=14 | other tokens={}
+62 53 | numeric=652/652 | blank=0 | min=-1, median=23, max=31 | zeros=2 | negatives=11 | other tokens={}
+63 54 | numeric=652/652 | blank=0 | min=-1, median=23, max=30 | zeros=1 | negatives=25 | other tokens={}
+64 55 | numeric=652/652 | blank=0 | min=-1, median=22, max=29 | zeros=1 | negatives=44 | other tokens={}
+65 56 | numeric=652/652 | blank=0 | min=-1, median=21, max=30 | zeros=8 | negatives=55 | other tokens={}
+66 57 | numeric=652/652 | blank=0 | min=-1, median=18, max=31 | zeros=12 | negatives=57 | other tokens={}
+67 58 | numeric=652/652 | blank=0 | min=-1, median=20, max=29 | zeros=1 | negatives=47 | other tokens={}
+68 59 | numeric=652/652 | blank=0 | min=-1, median=21, max=28 | zeros=2 | negatives=32 | other tokens={}
+69 60 | numeric=652/652 | blank=0 | min=-1, median=24, max=30 | zeros=1 | negatives=12 | other tokens={}

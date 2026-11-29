@@ -1,0 +1,15 @@
+Exploratory longitudinal imaging forecast
+Eyes: 64 | Patients: 39
+Endpoint: patient-weighted MAE at measurable visit 4 locations.
+persistence: 3.0774 dB
+perimetry: 3.1328 dB
+latest_photo: 3.1377 dB
+raw_map: 3.1791 dB
+stable_map: 3.1805 dB
+Paired differences (negative favours the first model):
+stable_map minus latest_photo: +0.0428 dB [+0.0169, +0.0727] | lower MAE for 11/39
+stable_map minus raw_map: +0.0014 dB [-0.0013, +0.0041] | lower MAE for 16/39
+raw_map minus latest_photo: +0.0414 dB [+0.0157, +0.0714] | lower MAE for 11/39
+latest_photo minus perimetry: +0.0049 dB [-0.0107, +0.0207] | lower MAE for 20/39
+stable_map minus persistence: +0.1032 dB [-0.0015, +0.2061] | lower MAE for 15/39
+Intervals condition on the fitted models and folds.

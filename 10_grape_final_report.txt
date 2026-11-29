@@ -1,0 +1,13 @@
+Final GRAPE forecast results
+Cohort: 91 patients, 163 eyes, 59 locations.
+Primary result: all four methods matched persistence at 3.5564 dB.
+Contrasts are model minus comparator. Positive values favour the comparator.
+Intervals: 20,000 paired patient bootstrap resamples of saved out-of-fold scores.
+Forced-trend comparisons are exploratory.
+
+Reference benchmark | Independent pointwise trend vs Visit 3 persistence: +1.0903 dB [+0.8685, +1.3061] | lower/tied/higher=3/0/88
+Sensitivity: trend mandatory | Uniform trend shrinkage vs Visit 3 persistence: +0.1329 dB [+0.1109, +0.1556] | lower/tied/higher=2/0/89
+Sensitivity: trend mandatory | Fixed graph smoothing vs Visit 3 persistence: +0.0794 dB [+0.0617, +0.0971] | lower/tied/higher=7/0/84
+Sensitivity: trend mandatory | Adaptive graph smoothing vs Visit 3 persistence: +0.1231 dB [+0.1019, +0.1447] | lower/tied/higher=3/0/88
+Sensitivity: trend mandatory | Adaptive graph smoothing vs Uniform trend shrinkage: -0.0099 dB [-0.0115, -0.0083] | lower/tied/higher=91/0/0
+Sensitivity: trend mandatory | Adaptive graph smoothing vs Fixed graph smoothing: +0.0437 dB [+0.0370, +0.0512] | lower/tied/higher=1/0/90

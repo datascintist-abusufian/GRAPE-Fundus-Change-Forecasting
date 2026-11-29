@@ -1,0 +1,28 @@
+Internal imaging evaluation with nested patient folds
+Patients: 91 | Eyes: 163
+Acquisition device counts: {np.str_('CR-2 PLUS AF Digital Retinal Camera (CANON, Japan)'): 74, np.str_('TRC-NW8 Fundus Camera (TOPCON, Japan)'): 81, np.str_('CR-2 AF Digital Retinal Camera (CANON, Japan)'): 8}
+persistence: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871
+field_gate: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871
+full_gate: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871
+roi_gate: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871
+full_gate minus field_gate: +0.0000 dB | lower MAE for 0/91 patients
+roi_gate minus field_gate: +0.0000 dB | lower MAE for 0/91 patients
+roi_gate minus full_gate: +0.0000 dB | lower MAE for 0/91 patients
+full_gate minus persistence: +0.0000 dB | lower MAE for 0/91 patients
+roi_gate minus persistence: +0.0000 dB | lower MAE for 0/91 patients
+Selected (trend strength, gate penalty) by outer fold:
+Fold 1 | field_gate: (0, 0)
+Fold 1 | full_gate: (0, 0)
+Fold 1 | roi_gate: (0, 0)
+Fold 2 | field_gate: (0, 0)
+Fold 2 | full_gate: (0, 0)
+Fold 2 | roi_gate: (0, 0)
+Fold 3 | field_gate: (0, 0)
+Fold 3 | full_gate: (0, 0)
+Fold 3 | roi_gate: (0, 0)
+Fold 4 | field_gate: (0, 0)
+Fold 4 | full_gate: (0, 0)
+Fold 4 | roi_gate: (0, 0)
+Fold 5 | field_gate: (0, 0)
+Fold 5 | full_gate: (0, 0)
+Fold 5 | roi_gate: (0, 0)
