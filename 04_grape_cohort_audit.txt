@@ -1,0 +1,8 @@
+Cohort: 163 eyes from 91 patients
+History rows: 489
+Target rows: 163
+Visual field locations retained: 59
+Below-range history cells: 1252/28851
+Below-range target cells: 479/9617
+Eyes with at least one below-range target: 45
+Visit 3-to-4 gap in years: min=0.425, median=0.593, max=2.203

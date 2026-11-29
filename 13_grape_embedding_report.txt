@@ -1,0 +1,10 @@
+Encoder: hf-hub:bitfount/RETFound_MAE
+Versions: torch=2.11.0+cu128, timm=1.0.22
+Device: cuda
+Input size: 224 x 224, RGB
+Normalization mean: [0.5, 0.5, 0.5]
+Normalization std: [0.5, 0.5, 0.5]
+Full photograph embeddings: (163, 1024)
+ROI crop embeddings: (163, 1024)
+All embeddings are finite and nonzero.
+Saved: 13_grape_retfound_embeddings.npz

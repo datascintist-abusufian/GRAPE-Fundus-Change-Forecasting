@@ -1,0 +1,16 @@
+Original image members indexed: 631
+ROI image members indexed: 631
+Candidate history visits: 489
+Blank / nonblank workbook references: 0 / 489
+Unique original / ROI matches: 279 / 279
+Unmatched nonblank references, original / ROI: 210 / 210
+Ambiguous references, original / ROI: 0 / 0
+Visits with both views: 279
+Eyes with an original photograph: 163/163
+Eyes with a same-visit original and ROI crop: 163/163
+Patients with at least one paired eye: 91/91
+Fold 1: 33 paired eyes, 18 patients
+Fold 2: 33 paired eyes, 18 patients
+Fold 3: 33 paired eyes, 19 patients
+Fold 4: 32 paired eyes, 18 patients
+Fold 5: 32 paired eyes, 18 patients

@@ -1,0 +1,16 @@
+Verified official workbook: GRAPE_official_v1.xlsx
+Size: 444,929 bytes | MD5: 8ae16188a7a5fe5b16582a6bb667d797
+Follow-up columns A–D: ['Subject Number', 'Laterality', 'Visit Number', 'Interval Years']
+Baseline eyes: 263
+Baseline patients: 144
+Duplicate baseline eye keys: 0
+Follow-up rows with valid eye key, visit and interval: 1115
+Follow-up rows with unreadable visit or interval: 0
+Rows without recognised eye key, including headers: {'Baseline': 2, 'Follow-up': 2}
+Follow-up visit number counts: {1: 263, 2: 263, 3: 263, 4: 163, 5: 88, 6: 50, 7: 18, 8: 5, 9: 2}
+Eyes with follow-up but no baseline match: 0
+Matched eyes with duplicate follow-up visit numbers: 0
+Matched eyes with non-increasing raw intervals: 0
+Matched eyes by valid follow-up count: {3: 100, 4: 75, 5: 38, 6: 32, 7: 13, 8: 3, 9: 2}
+Candidate eyes with baseline plus at least 3 follow-ups: 263
+Candidate patients: 144

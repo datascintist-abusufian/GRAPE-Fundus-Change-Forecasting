@@ -1,0 +1,10 @@
+Registration outcomes: {'pass': 64, 'insufficient_matches': 10, 'review': 6}
+Passing pairs: 64/80
+Patients with a passing pair: 39/48
+Median held-out landmark error among passing pairs: 1.11 px
+Fold 1: 14 passing eyes, 9 patients
+Fold 2: 9 passing eyes, 5 patients
+Fold 3: 13 passing eyes, 8 patients
+Fold 4: 12 passing eyes, 7 patients
+Fold 5: 16 passing eyes, 10 patients
+QC examples rendered: 3

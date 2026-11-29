@@ -1,0 +1,26 @@
+Sensitivity analysis: nested evaluation with mandatory trend adjustment
+Lower MAE is better.
+persistence: MAE=3.5564 dB | below-range sensitivity=0.5866 | specificity=0.9871 | precision=0.7043
+uniform: MAE=3.6893 dB | below-range sensitivity=0.6054 | specificity=0.9846 | precision=0.6729
+fixed_graph: MAE=3.6357 dB | below-range sensitivity=0.6033 | specificity=0.9850 | precision=0.6784
+adaptive_graph: MAE=3.6794 dB | below-range sensitivity=0.6096 | specificity=0.9846 | precision=0.6744
+Adaptive minus persistence: +0.1231 dB | lower MAE for 3/91 patients
+Adaptive minus uniform: -0.0099 dB | lower MAE for 91/91 patients
+Adaptive minus fixed_graph: +0.0437 dB | lower MAE for 1/91 patients
+
+Selected (trend strength, graph mix) by outer fold:
+Fold 1 | uniform: (0.125, 0)
+Fold 1 | fixed_graph: (0.125, 1)
+Fold 1 | adaptive_graph: (0.125, 1)
+Fold 2 | uniform: (0.125, 0)
+Fold 2 | fixed_graph: (0.125, 1)
+Fold 2 | adaptive_graph: (0.125, 1)
+Fold 3 | uniform: (0.125, 0)
+Fold 3 | fixed_graph: (0.125, 1)
+Fold 3 | adaptive_graph: (0.125, 1)
+Fold 4 | uniform: (0.125, 0)
+Fold 4 | fixed_graph: (0.125, 1)
+Fold 4 | adaptive_graph: (0.125, 1)
+Fold 5 | uniform: (0.125, 0)
+Fold 5 | fixed_graph: (0.125, 1)
+Fold 5 | adaptive_graph: (0.125, 1)

@@ -1,0 +1,8 @@
+Control registration and scoring: {'pass': 64, 'analysed': 64}
+Injected sector: 0; peak displacement: 4 px
+OD no-change sectors flagged: 0/512
+OD injected sectors recovered in the positive direction: 64/64
+OD sectors outside the injection flagged: 0/448
+OC no-change sectors flagged: 0/512
+OC injected sectors recovered in the positive direction: 64/64
+OC sectors outside the injection flagged: 0/448

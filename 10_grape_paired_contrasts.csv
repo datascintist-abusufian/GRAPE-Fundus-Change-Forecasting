@@ -1,0 +1,7 @@
+analysis,model,comparator,mean_paired_difference_db,bootstrap_95_low_db,bootstrap_95_high_db,patients_lower_mae,patients_tied,patients_higher_mae
+Reference benchmark,Independent pointwise trend,Visit 3 persistence,1.0902602164388584,0.8684683539280544,1.3061070820399945,3,0,88
+Sensitivity: trend mandatory,Uniform trend shrinkage,Visit 3 persistence,0.13292705140548874,0.11085553082647435,0.15559942578997174,2,0,89
+Sensitivity: trend mandatory,Fixed graph smoothing,Visit 3 persistence,0.07937277935156145,0.061690343113046026,0.09712029925787943,7,0,84
+Sensitivity: trend mandatory,Adaptive graph smoothing,Visit 3 persistence,0.12306541776780996,0.10185129937083097,0.1446698733328221,3,0,88
+Sensitivity: trend mandatory,Adaptive graph smoothing,Uniform trend shrinkage,-0.009861633637678793,-0.011529373499351373,-0.008341697887892196,91,0,0
+Sensitivity: trend mandatory,Adaptive graph smoothing,Fixed graph smoothing,0.043692638416248514,0.03698628185744081,0.051201586429511066,1,0,90

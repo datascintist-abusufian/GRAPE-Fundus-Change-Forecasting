@@ -1,0 +1,7 @@
+JSON files indexed: 631
+Annotations audited: 128
+Coordinate checks: {'roi_dimensions_match': 128}
+Annotation label combinations: {'{"OD": 1, "OC": 1}': 128}
+Pairs eligible for visual contour checks: 64/64
+Patients with an eligible pair: 39/39
+Saved early and later crop overlays.

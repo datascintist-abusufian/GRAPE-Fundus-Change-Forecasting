@@ -1,0 +1,7 @@
+model,comparator,difference_db,bootstrap_95_low_db,bootstrap_95_high_db,patients_lower_mae,patients_tied,patients_higher_mae
+Full fundus photograph gate,Perimetry-only gate,0.0014290987477424777,-0.0005530752598905007,0.0036959567019997086,46,0,45
+Optic nerve head crop gate,Perimetry-only gate,0.0008550538533191718,-0.00016905413607149305,0.0019160241390099762,39,0,52
+Optic nerve head crop gate,Full fundus photograph gate,-0.0005740448944233059,-0.002977904804141694,0.0015908305303175933,43,0,48
+Perimetry-only gate,Visit 3 persistence,0.01682556775764936,0.012920924343763466,0.02068919184323078,8,0,83
+Full fundus photograph gate,Visit 3 persistence,0.01825466650539184,0.013643496933390347,0.022750597753181594,7,0,84
+Optic nerve head crop gate,Visit 3 persistence,0.01768062161096853,0.01342696301974298,0.02188769095152215,7,0,84

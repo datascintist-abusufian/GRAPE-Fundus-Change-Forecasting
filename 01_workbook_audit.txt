@@ -1,0 +1,31 @@
+FIGSHARE: 'VF and clinical information.xlsx' | 444,929 bytes | MD5: 8ae16188a7a5fe5b16582a6bb667d797
+
+LOCAL FILE: 'VF and clinical information .xlsx'
+Size: 384,623 bytes
+MD5: 0633412066f731dc170856d33b7634d6
+Exact match to Figshare v1: NO
+
+SHEET: 'Baseline'
+Worksheet dimensions: None rows x None columns
+Row 1 labels: 1='Subject Number' | 2='Laterality' | 3='Age' | 4='Gender' | 5='IOP: Dr Ummesalma' | 6='CCT' | 7='Total Visits' | 8='Progression Status' | 11='Category of Glaucoma' | 12='OCT RNFL thickness' | 17='Corresponding CFP [Colour fundus photo]' | 18='Acquisition Device' | 19='Resolution' | 20='VF'
+Rows with an integer ID in column A: 0
+
+SHEET: 'Follow-up'
+Worksheet dimensions: None rows x None columns
+Row 1 labels: 1='Subject Number' | 2='Laterality' | 3='Visit Number' | 4='Interval Years' | 5='IOP' | 6='Corresponding CFP' | 7='Acquisition Device' | 8='Resolusion' | 9='VF'
+Rows with an integer ID in column A: 0
+
+LOCAL FILE: 'VF and clinical information.xlsx'
+Size: 383,003 bytes
+MD5: db58c97ef46a7e7942943d787bc250a0
+Exact match to Figshare v1: NO
+
+SHEET: 'Baseline'
+Worksheet dimensions: None rows x None columns
+Row 1 labels: 1='Subject Number' | 2='Laterality' | 3='Age' | 4='Gender' | 5='IOP' | 6='CCT' | 7='Total Visits' | 8='Progression Status' | 11='Category of Glaucoma' | 12='OCT RNFL thickness' | 17='Corresponding CFP' | 18='Acquisition Device' | 19='Resolution' | 20='VF'
+Rows with an integer ID in column A: 0
+
+SHEET: 'Follow-up'
+Worksheet dimensions: None rows x None columns
+Row 1 labels: 1='Subject Number' | 2='Laterality' | 3='Visit Number' | 4='Interval Years' | 5='IOP' | 6='Corresponding CFP' | 7='Acquisition Device' | 8='Resolusion' | 9='VF'
+Rows with an integer ID in column A: 0

@@ -1,0 +1,12 @@
+Pairs with sufficient registration refits: 64/64
+Patients represented: 39/39
+Pairs excluded at resampling: 0
+Optic disc sectors flagged stable: 364/512
+Optic cup sectors flagged stable: 429/512
+Eyes with at least one stable sector: 64/64
+Fold 1: 14 eyes, 9 patients
+Fold 2: 9 eyes, 5 patients
+Fold 3: 13 eyes, 8 patients
+Fold 4: 12 eyes, 7 patients
+Fold 5: 16 eyes, 10 patients
+Median registration-error example rendered: True
