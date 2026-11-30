@@ -36,7 +36,32 @@ The example was selected by median registration error, independently of visual f
 
 ## Data and reproduction
 
-The original [GRAPE v1 data](https://doi.org/10.6084/m9.figshare.c.6406319.v1) are hosted on Figshare. See the [data descriptor](https://doi.org/10.1038/s41597-023-02424-4) for acquisition and annotation details.
+### Dataset sources
+
+| Dataset | Role in this project | Source |
+| --- | --- | --- |
+| **GRAPE v1** | Main study data, including colour fundus photographs, optic nerve head crops, disc and cup annotations, and visual field and clinical records | [Official Figshare collection](https://doi.org/10.6084/m9.figshare.c.6406319.v1) |
+| **FIRE, 28-pair test subset** | External registration benchmark with 56 photographs and 28 reference landmark files | [Exact GPOreg data version used in this study](https://github.com/xintian-99/GPOreg/tree/eebf952b6fea9c5243dfbb7a11a41ac263bec4c6/data/fire) |
+
+GRAPE acquisition and annotation details are documented in the [GRAPE data descriptor](https://doi.org/10.1038/s41597-023-02424-4). The FIRE benchmark is described in the [FIRE dataset paper](https://doi.org/10.35119/maio.v1i4.42). The linked FIRE subset contains pairs A12–A14, P40–P49 and S57–S71. Its reference coordinates assess image registration.
+
+### Download GRAPE
+
+Open the [GRAPE v1 collection](https://doi.org/10.6084/m9.figshare.c.6406319.v1) and download the clinical workbook, colour fundus photographs, ROI images and JSON annotations needed by the scripts. The collection also provides annotated images and the drawing helper. Place the source files next to the scripts using the filenames listed below. Step 02 downloads and verifies the official workbook as `GRAPE_official_v1.xlsx`.
+
+### Download the FIRE benchmark subset
+
+For a fresh download, run the following in the repository folder using PowerShell.
+
+```powershell
+git clone https://github.com/xintian-99/GPOreg.git fire_upstream
+if ($LASTEXITCODE -ne 0) { throw 'FIRE source download failed.' }
+git -C fire_upstream checkout --detach eebf952b6fea9c5243dfbb7a11a41ac263bec4c6
+if ($LASTEXITCODE -ne 0) { throw 'Could not select the study data version.' }
+Copy-Item -LiteralPath '.\fire_upstream\data\fire' -Destination '.\fire' -Recurse -ErrorAction Stop
+```
+
+The resulting `fire/img` directory contains the photographs and `fire/gt_kps` contains the reference landmark files. The upstream `geo_kps_1000` directory contains additional matched keypoints. Dataset attribution and reuse terms are provided by the original data authors and the [GPOreg data notice](https://github.com/xintian-99/GPOreg/blob/eebf952b6fea9c5243dfbb7a11a41ac263bec4c6/LICENSE).
 
 Scripts resolve their inputs relative to the script directory and write numbered outputs there. Keep the scripts, source archives, and derived files together. Use the archive names expected by Steps 11 and 20, or update those paths for your downloads. The workflow was run in Windows PowerShell. It requires Python with NumPy, SciPy, openpyxl, Pillow, Matplotlib, OpenCV, PyTorch, torchvision, timm and huggingface_hub. The annotation scripts use Windows `tar.exe` to read `json.rar`. Step 13 downloads the [RETFound colour fundus checkpoint](https://huggingface.co/bitfount/RETFound_MAE) when needed.
 
