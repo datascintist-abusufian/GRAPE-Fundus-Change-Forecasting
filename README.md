@@ -4,17 +4,9 @@ This repository contains the code, figures, and derived results for measuring op
 
 ## Imaging workflow
 
-```mermaid
-flowchart TD
-    A["Early and later photographs of the same eye"] --> B["Match landmarks and register the later photograph"]
-    C["GRAPE disc and cup annotations"] --> D["Place both contours in the registered image"]
-    B --> D
-    D --> E["Measure signed boundary differences by sector"]
-    E --> F["Resample landmarks and flag stable differences"]
-    F --> G["Contour change map"]
-    G --> H["Test added value for visit 4 forecasting"]
-    I["Visits 1–3 perimetry and latest photograph"] --> H
-```
+![Block diagram of the pipeline with real images from one GRAPE eye: serial fundus input, landmark registration, optic disc and cup contour transfer, signed boundary change map, and the visit 4 visual field forecast](25_grape_block_diagram.png)
+
+**a,** Visit 1 and visit 2 colour fundus photographs of the same eye. **b,** Landmark registration of the visit 2 photograph; the overlay shows vessel edges from both visits after alignment. **c,** Optic disc (OD) and optic cup (OC) annotations placed in the visit 1 frame. **d,** Signed sector-wise boundary change, with sectors that are not stable across 200 bootstrap refits shown in grey. **e,** The visit 4 forecast. Perimetry features, frozen RETFound features of the latest photograph and the 16 stable sector changes are concatenated and passed to a per-location ridge model of change from visit 3. Strips show the 59 test locations in data order, not their spatial layout. The output rows are the held-out forecast for this eye, the observed field and the absolute error. The dot plot gives cohort MAE from Step 24. All images and values come from the median registration-error eye (patient 63, left eye), which was chosen without reference to visual field outcomes. [Open the figure PDF](25_grape_block_diagram.pdf) · [SVG](25_grape_block_diagram.svg).
 
 ### Actual input and output from a matched GRAPE eye
 
@@ -34,6 +26,7 @@ The example was selected by median registration error, independently of visual f
 | 18–22 | Identify serial pairs, register images, map crop contours, and assess stability | [Pair audit](18_longitudinal_fundus_audit.txt) · [Registration QC](19_fundus_registration_qc.pdf) · [Crop overlays](20_grape_contour_qc.pdf) · [Unfiltered map](21_grape_boundary_example.pdf) · [Sector measurements](22_grape_stable_sectors.csv) |
 | 23 | Test unchanged contours and injected contour displacement | [Control script](23_validate_grape_change_measurement.py) · [Control figure](23_grape_registration_controls.pdf) · [Control report](23_grape_registration_control_report.txt) |
 | 24 | Compare longitudinal forecasts on the same eyes under nested patient-fold evaluation | [Forecast script](24_test_grape_change_forecast.py) · [Fold settings](24_grape_change_forecast_settings.csv) · [Patient scores](24_grape_change_forecast_patient_scores.csv) · [Final report](24_grape_change_forecast_report.txt) |
+| 25 | Draw the pipeline block diagram from the Step 19 and 22 figures and a refit of the Step 24 forecast, checked against the Step 24 scores | [Figure script](25_make_block_diagram.py) · [Block diagram](25_grape_block_diagram.pdf) |
 
 ## Main findings
 
