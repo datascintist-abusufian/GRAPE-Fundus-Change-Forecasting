@@ -1,0 +1,14 @@
+{
+  "script_sha256": "c3a83f15e9cbd3df9f2ee20b77ceeacd1c8090d8e7b02aa26e4d19d8cf582f08",
+  "actual_mirror_full_download_and_inventory_passed": true,
+  "mirror_pairs": 134,
+  "mirror_image_filenames": 268,
+  "mirror_distinct_decoded_images": 124,
+  "mirror_archive_sha256": "1dbeac908b2f4d1c3928e179c9181db90b0bc3d89180afddf5533080ff333a7a",
+  "synthetic_checks": [
+    "download_resume_bytes",
+    "unsafe_zip_path_rejected",
+    "shared_image_exposure_propagated"
+  ],
+  "registration_model_fitted": false
+}
