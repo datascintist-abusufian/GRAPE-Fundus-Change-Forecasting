@@ -1,0 +1,9 @@
+﻿group,label,eyes,patients
+original,Original cohort,263,144
+forecast,Forecast cohort,163,91
+excluded,Excluded from forecasting,100,59
+longitudinal,Longitudinal image pairs,80,48
+no_pair,No longitudinal image pair,83,47
+registered,Registered subset,64,39
+not_registered,Other forecast eyes,99,59
+registration_failed,Failed/review registration,16,15

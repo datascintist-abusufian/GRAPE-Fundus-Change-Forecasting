@@ -1,0 +1,7 @@
+model,comparator,original_difference_db,refit_percentile_2_5_db,refit_percentile_97_5_db,refit_mean_minus_original_db,source,precision
+hgb_full_photo,hgb_perimetry,0.0717,-0.0294,0.0000,-0.0746,author_supplied_completed_step50_console_report,rounded_four_decimals
+hgb_onh_crop,hgb_perimetry,0.0717,-0.0294,0.0000,-0.0746,author_supplied_completed_step50_console_report,rounded_four_decimals
+hgb_full_photo,persistence,0.0000,0.0000,0.0000,0.0000,author_supplied_completed_step50_console_report,rounded_four_decimals
+hgb_onh_crop,persistence,0.0000,0.0000,0.0000,0.0000,author_supplied_completed_step50_console_report,rounded_four_decimals
+hgb_perimetry,persistence,-0.0717,0.0000,0.0294,0.0746,author_supplied_completed_step50_console_report,rounded_four_decimals
+hgb_onh_crop,hgb_full_photo,0.0000,0.0000,0.0000,0.0000,author_supplied_completed_step50_console_report,rounded_four_decimals

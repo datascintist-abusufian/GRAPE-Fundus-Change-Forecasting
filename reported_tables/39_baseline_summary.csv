@@ -1,0 +1,65 @@
+﻿group,group_label,variable,label,unit,type,eyes,patients,n,missing,mean,sd,median,q1,q3,count,percent
+original,Original cohort,age_years,Age,years,continuous,263,144,263,0,41.51330798479088,15.202915477482284,41.0,28.5,53.0,,
+original,Original cohort,male,Male sex,proportion,binary,263,144,263,0,0.5133079847908745,0.5007758181566914,1.0,0.0,1.0,135.0,51.33079847908745
+original,Original cohort,open_angle,Open-angle glaucoma,proportion,binary,263,144,263,0,0.9657794676806084,0.18214178699348815,1.0,1.0,1.0,254.0,96.57794676806084
+original,Original cohort,iop_mmhg,Intraocular pressure,mmHg,continuous,263,144,263,0,17.452851711026618,5.271193268883854,17.0,14.0,20.0,,
+original,Original cohort,cct_um,Central corneal thickness,micrometres,continuous,263,144,263,0,534.9657794676806,32.608754737865,540.0,517.0,554.5,,
+original,Original cohort,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,263,144,244,19,79.75,16.11835724660606,80.0,68.0,92.0,,
+original,Original cohort,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,263,144,263,0,21.382202406501154,4.899687546390509,22.610169491525422,18.423728813559322,25.127118644067796,,
+original,Original cohort,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,263,144,263,0,4.169620416317588,11.117918039915448,0.0,0.0,0.0,,
+forecast,Forecast cohort,age_years,Age,years,continuous,163,91,163,0,38.74846625766871,14.854580520766264,37.0,26.0,51.0,,
+forecast,Forecast cohort,male,Male sex,proportion,binary,163,91,163,0,0.5644171779141104,0.49736105840641276,1.0,0.0,1.0,92.0,56.44171779141104
+forecast,Forecast cohort,open_angle,Open-angle glaucoma,proportion,binary,163,91,163,0,0.9815950920245399,0.13482465237983499,1.0,1.0,1.0,160.0,98.15950920245399
+forecast,Forecast cohort,iop_mmhg,Intraocular pressure,mmHg,continuous,163,91,163,0,17.563803680981593,5.862254465477514,17.5,13.85,20.0,,
+forecast,Forecast cohort,cct_um,Central corneal thickness,micrometres,continuous,163,91,163,0,535.0061349693251,31.868459761367784,541.0,519.0,555.5,,
+forecast,Forecast cohort,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,163,91,159,4,79.20125786163523,16.78485599618994,77.0,67.5,92.0,,
+forecast,Forecast cohort,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,163,91,163,0,21.50925066872948,5.036638142264801,23.10169491525424,18.85106716886378,25.14406779661017,,
+forecast,Forecast cohort,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,163,91,163,0,4.273682021420401,11.974998609130157,0.0,0.0,0.0,,
+excluded,Excluded from forecasting,age_years,Age,years,continuous,100,59,100,0,46.02,14.74769627618312,46.0,33.0,57.25,,
+excluded,Excluded from forecasting,male,Male sex,proportion,binary,100,59,100,0,0.43,0.497569851956243,0.0,0.0,1.0,43.0,43.0
+excluded,Excluded from forecasting,open_angle,Open-angle glaucoma,proportion,binary,100,59,100,0,0.94,0.23868325657594203,1.0,1.0,1.0,94.0,94.0
+excluded,Excluded from forecasting,iop_mmhg,Intraocular pressure,mmHg,continuous,100,59,100,0,17.272000000000002,4.152669337457851,16.5,14.375,20.0,,
+excluded,Excluded from forecasting,cct_um,Central corneal thickness,micrometres,continuous,100,59,100,0,534.9,33.94365503553966,540.0,514.75,552.5,,
+excluded,Excluded from forecasting,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,100,59,85,15,80.7764705882353,14.832699133516941,82.0,68.0,91.0,,
+excluded,Excluded from forecasting,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,100,59,100,0,21.17511373906898,4.685381220337666,21.58474576271186,18.206458211572183,25.021186440677965,,
+excluded,Excluded from forecasting,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,100,59,100,0,4.0,9.613639586950855,0.0,0.0,0.0,,
+longitudinal,Longitudinal image pairs,age_years,Age,years,continuous,80,48,80,0,38.8875,14.117942394993486,36.0,28.0,51.0,,
+longitudinal,Longitudinal image pairs,male,Male sex,proportion,binary,80,48,80,0,0.5,0.5031546054266276,0.5,0.0,1.0,40.0,50.0
+longitudinal,Longitudinal image pairs,open_angle,Open-angle glaucoma,proportion,binary,80,48,80,0,1.0,0.0,1.0,1.0,1.0,80.0,100.0
+longitudinal,Longitudinal image pairs,iop_mmhg,Intraocular pressure,mmHg,continuous,80,48,80,0,17.2625,5.204826752062679,17.5,14.375,19.55,,
+longitudinal,Longitudinal image pairs,cct_um,Central corneal thickness,micrometres,continuous,80,48,80,0,537.8125,32.66597104873758,541.5,519.5,560.0,,
+longitudinal,Longitudinal image pairs,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,80,48,79,1,82.53164556962025,17.51690424809336,81.0,70.5,94.5,,
+longitudinal,Longitudinal image pairs,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,80,48,80,0,22.14962099323479,4.822872105683962,23.313559322033896,20.275423728813557,25.9364406779661,,
+longitudinal,Longitudinal image pairs,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,80,48,80,0,2.9449152542372885,9.495446787039027,0.0,0.0,0.0,,
+no_pair,No longitudinal image pair,age_years,Age,years,continuous,83,47,83,0,38.6144578313253,15.616463580575596,37.0,25.0,50.5,,
+no_pair,No longitudinal image pair,male,Male sex,proportion,binary,83,47,83,0,0.6265060240963856,0.48667220834757136,1.0,0.0,1.0,52.0,62.65060240963856
+no_pair,No longitudinal image pair,open_angle,Open-angle glaucoma,proportion,binary,83,47,83,0,0.963855421686747,0.18778445950728181,1.0,1.0,1.0,80.0,96.3855421686747
+no_pair,No longitudinal image pair,iop_mmhg,Intraocular pressure,mmHg,continuous,83,47,83,0,17.85421686746988,6.451418849517301,17.0,13.5,20.0,,
+no_pair,No longitudinal image pair,cct_um,Central corneal thickness,micrometres,continuous,83,47,83,0,532.3012048192771,31.037245500959095,540.0,518.5,552.0,,
+no_pair,No longitudinal image pair,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,83,47,80,3,75.9125,15.442169577679904,75.0,64.5,86.25,,
+no_pair,No longitudinal image pair,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,83,47,83,0,20.892026259567736,5.1886339330054945,22.966101694915253,17.70566502463054,24.66101694915254,,
+no_pair,No longitudinal image pair,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,83,47,83,0,5.554421074127016,13.894456088421267,0.0,0.0,3.389830508474576,,
+registered,Registered subset,age_years,Age,years,continuous,64,39,64,0,37.046875,13.442918342808923,34.0,28.0,51.0,,
+registered,Registered subset,male,Male sex,proportion,binary,64,39,64,0,0.484375,0.503706499953334,0.0,0.0,1.0,31.0,48.4375
+registered,Registered subset,open_angle,Open-angle glaucoma,proportion,binary,64,39,64,0,1.0,0.0,1.0,1.0,1.0,64.0,100.0
+registered,Registered subset,iop_mmhg,Intraocular pressure,mmHg,continuous,64,39,64,0,17.075,3.9546235748864413,18.25,14.875,19.775,,
+registered,Registered subset,cct_um,Central corneal thickness,micrometres,continuous,64,39,64,0,539.4375,33.87599937025229,545.5,519.5,560.0,,
+registered,Registered subset,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,64,39,64,0,84.390625,16.62243386329699,83.5,71.75,95.25,,
+registered,Registered subset,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,64,39,64,0,22.814167542714443,4.569236238678073,24.127118644067796,21.0635593220339,26.08898305084746,,
+registered,Registered subset,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,64,39,64,0,1.2976694915254237,5.0599537966358,0.0,0.0,0.0,,
+not_registered,Other forecast eyes,age_years,Age,years,continuous,99,59,99,0,39.84848484848485,15.667699540946664,38.0,25.5,53.0,,
+not_registered,Other forecast eyes,male,Male sex,proportion,binary,99,59,99,0,0.6161616161616161,0.48879424132080546,1.0,0.0,1.0,61.0,61.61616161616161
+not_registered,Other forecast eyes,open_angle,Open-angle glaucoma,proportion,binary,99,59,99,0,0.9696969696969697,0.17229219690157924,1.0,1.0,1.0,96.0,96.96969696969697
+not_registered,Other forecast eyes,iop_mmhg,Intraocular pressure,mmHg,continuous,99,59,99,0,17.87979797979798,6.818985797441594,16.5,13.5,20.0,,
+not_registered,Other forecast eyes,cct_um,Central corneal thickness,micrometres,continuous,99,59,99,0,532.1414141414141,30.331505174373778,535.0,518.5,552.0,,
+not_registered,Other forecast eyes,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,99,59,95,4,75.70526315789473,16.0523569451293,74.0,62.5,88.0,,
+not_registered,Other forecast eyes,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,99,59,99,0,20.665668043123045,5.1654573418798115,22.54237288135593,16.66101694915254,24.398305084745765,,
+not_registered,Other forecast eyes,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,99,59,99,0,6.197568909433316,14.528171134680758,0.0,0.0,4.237288135593221,,
+registration_failed,Failed/review registration,age_years,Age,years,continuous,16,15,16,0,46.25,14.780617939269883,46.5,39.25,58.0,,
+registration_failed,Failed/review registration,male,Male sex,proportion,binary,16,15,16,0,0.5625,0.51234753829798,1.0,0.0,1.0,9.0,56.25
+registration_failed,Failed/review registration,open_angle,Open-angle glaucoma,proportion,binary,16,15,16,0,1.0,0.0,1.0,1.0,1.0,16.0,100.0
+registration_failed,Failed/review registration,iop_mmhg,Intraocular pressure,mmHg,continuous,16,15,16,0,18.012500000000003,8.731618788441617,15.9,13.5,17.75,,
+registration_failed,Failed/review registration,cct_um,Central corneal thickness,micrometres,continuous,16,15,16,0,531.3125,27.27078717846871,530.0,516.25,551.25,,
+registration_failed,Failed/review registration,rnfl_mean_um,Mean RNFL thickness,micrometres,continuous,16,15,15,1,74.6,19.56965581126629,70.0,56.5,93.5,,
+registration_failed,Failed/review registration,vf_measurable_mean_db,Mean measurable baseline VF sensitivity,dB,continuous,16,15,16,0,19.49143479531618,5.039308864737889,21.43220338983051,13.590743274053807,23.406779661016948,,
+registration_failed,Failed/review registration,vf_below_percent,Baseline VF locations below range,percent of 59 locations,continuous,16,15,16,0,9.533898305084747,17.590955951944892,0.0,0.0,12.288135593220339,,

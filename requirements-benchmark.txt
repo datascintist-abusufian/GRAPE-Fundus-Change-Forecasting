@@ -1,0 +1,15 @@
+# Known nonlinear/extraction requirements; not a recovered complete pip freeze.
+numpy>=2.3,<3
+scipy>=1.16,<2
+pandas>=2.2,<3
+openpyxl>=3.1,<4
+matplotlib>=3.10,<4
+threadpoolctl>=3.6,<4
+joblib>=1.5,<2
+scikit-learn==1.9.0
+Pillow>=11
+huggingface_hub>=1.0
+timm==1.0.22
+torch==2.11.0
+torchvision==0.26.0
+# Install the appropriate CUDA build separately for GPU feature extraction.

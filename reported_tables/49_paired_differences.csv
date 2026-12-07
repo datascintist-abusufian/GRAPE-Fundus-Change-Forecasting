@@ -1,0 +1,6 @@
+model,comparator,original_difference_db,one_resample_refit_difference_db,one_resample_fixed_difference_db
+hgb_full_photo,hgb_perimetry,0.07174009695002459,0.0,0.06444405204097681
+hgb_onh_crop,hgb_perimetry,0.07174009695002459,0.0,0.06444405204097681
+hgb_full_photo,persistence,0.0,0.0,0.0
+hgb_onh_crop,persistence,0.0,0.0,0.0
+hgb_perimetry,persistence,-0.07174009695002459,0.0,-0.06444405204097681

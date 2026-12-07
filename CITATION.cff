@@ -1,41 +1,12 @@
 cff-version: 1.2.0
-message: "If you refer to this work, please cite it as below."
-title: "GRAPE fundus change measurement and visual field forecasting"
-abstract: >-
-  Code, figures and derived results for measuring optic disc and cup boundary
-  differences between serial colour fundus photographs in the GRAPE dataset and
-  testing their value for forecasting the next visual field.
+message: "Please cite this versioned source snapshot and the original GRAPE and RETFound publications."
 type: software
+title: "GRAPE matched fundus forecasting benchmark: source and aggregate tables"
 authors:
-  - given-names: "Md Abu"
-    family-names: "Sufian"
-    affiliation: "University of East London"
+  - family-names: Sufian
+    given-names: Md Abu
     orcid: "https://orcid.org/0009-0007-3503-6942"
+version: "2026.12.07-benchmark"
+date-released: 2026-12-07
 repository-code: "https://github.com/datascintist-abusufian/GRAPE-Fundus-Change-Forecasting"
-url: "https://abusufian.dev"
-date-released: 2026-11-29
-keywords:
-  - glaucoma
-  - colour fundus photography
-  - image registration
-  - optic disc and cup
-  - visual field forecasting
-  - RETFound
-  - GRAPE
-references:
-  - type: article
-    title: "GRAPE: A multi-modal dataset of longitudinal follow-up visual field and fundus images for glaucoma management"
-    authors:
-      - family-names: "Huang"
-        given-names: "Xiaoling"
-      - family-names: "Kong"
-        given-names: "Xiangyin"
-      - family-names: "Shen"
-        given-names: "Ziyan"
-      - family-names: "Jin"
-        given-names: "Kai"
-      - family-names: "Ye"
-        given-names: "Juan"
-    journal: "Scientific Data"
-    year: 2023
-    doi: "10.1038/s41597-023-02424-4"
+url: "https://github.com/datascintist-abusufian/GRAPE-Fundus-Change-Forecasting/releases/tag/v2026.12.07-benchmark"

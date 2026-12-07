@@ -1,0 +1,6 @@
+check,method,maximum_difference
+oof_prediction,persistence,0.0
+oof_prediction,hgb_perimetry,0.0
+oof_prediction,hgb_full_photo,0.0
+oof_prediction,hgb_onh_crop,0.0
+all_inner_candidate_losses,all,4.440892098500626e-16

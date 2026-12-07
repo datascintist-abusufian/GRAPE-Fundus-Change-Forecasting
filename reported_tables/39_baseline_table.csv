@@ -1,0 +1,9 @@
+﻿Characteristic,Original cohort,Forecast cohort,Excluded from forecasting,Registered subset,Other forecast eyes
+Age (years),41.51 (15.20); n=263,38.75 (14.85); n=163,46.02 (14.75); n=100,37.05 (13.44); n=64,39.85 (15.67); n=99
+Male sex,135/263 (51.3%),92/163 (56.4%),43/100 (43.0%),31/64 (48.4%),61/99 (61.6%)
+Open-angle glaucoma,254/263 (96.6%),160/163 (98.2%),94/100 (94.0%),64/64 (100.0%),96/99 (97.0%)
+Intraocular pressure (mmHg),17.45 (5.27); n=263,17.56 (5.86); n=163,17.27 (4.15); n=100,17.07 (3.95); n=64,17.88 (6.82); n=99
+Central corneal thickness (micrometres),534.97 (32.61); n=263,535.01 (31.87); n=163,534.90 (33.94); n=100,539.44 (33.88); n=64,532.14 (30.33); n=99
+Mean RNFL thickness (micrometres),79.75 (16.12); n=244,79.20 (16.78); n=159,80.78 (14.83); n=85,84.39 (16.62); n=64,75.71 (16.05); n=95
+Mean measurable baseline VF sensitivity (dB),21.38 (4.90); n=263,21.51 (5.04); n=163,21.18 (4.69); n=100,22.81 (4.57); n=64,20.67 (5.17); n=99
+Baseline VF locations below range (percent of 59 locations),4.17 (11.12); n=263,4.27 (11.97); n=163,4.00 (9.61); n=100,1.30 (5.06); n=64,6.20 (14.53); n=99

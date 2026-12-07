@@ -1,0 +1,17 @@
+cohort,model,comparator,difference,low,high,lower,tied,higher
+full_cohort,hgb_full_photo,hgb_perimetry,0.0717,0.0203,0.1239,36,0,55
+full_cohort,hgb_onh_crop,hgb_perimetry,0.0717,0.0203,0.1239,36,0,55
+full_cohort,hgb_full_photo,persistence,0.0,0.0,0.0,0,91,0
+full_cohort,hgb_onh_crop,persistence,0.0,0.0,0.0,0,91,0
+full_cohort,hgb_perimetry,persistence,-0.0717,-0.1239,-0.0203,55,0,36
+full_cohort,hgb_full_photo,ridge_full_photo,-0.0547,-0.0732,-0.0362,67,0,24
+full_cohort,hgb_onh_crop,ridge_onh_crop,-0.0549,-0.0734,-0.0362,68,0,23
+full_cohort,hgb_perimetry,ridge_perimetry,-0.1273,-0.1674,-0.0899,72,0,19
+concurrent,hgb_full_photo,hgb_perimetry,0.0,0.0,0.0,0,34,0
+concurrent,hgb_onh_crop,hgb_perimetry,0.0,0.0,0.0,0,34,0
+concurrent,hgb_full_photo,persistence,0.0,0.0,0.0,0,34,0
+concurrent,hgb_onh_crop,persistence,0.0,0.0,0.0,0,34,0
+concurrent,hgb_perimetry,persistence,0.0,0.0,0.0,0,34,0
+concurrent,hgb_full_photo,ridge_full_photo,-0.1035,-0.1457,-0.0634,27,0,7
+concurrent,hgb_onh_crop,ridge_onh_crop,-0.103,-0.1443,-0.0639,28,0,6
+concurrent,hgb_perimetry,ridge_perimetry,-0.1038,-0.1459,-0.0639,28,0,6

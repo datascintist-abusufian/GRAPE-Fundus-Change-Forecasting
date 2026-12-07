@@ -1,0 +1,15 @@
+cohort,method,tp,fp,fn,tn
+full_cohort,persistence,281,118,198,9020
+full_cohort,raw_perimetry,129,73,350,9065
+full_cohort,raw_full_photo,281,118,198,9020
+full_cohort,raw_onh_crop,281,118,198,9020
+full_cohort,floor_perimetry,129,73,350,9065
+full_cohort,floor_full_photo,281,118,198,9020
+full_cohort,floor_onh_crop,281,118,198,9020
+concurrent,persistence,57,18,54,3175
+concurrent,raw_perimetry,57,18,54,3175
+concurrent,raw_full_photo,57,18,54,3175
+concurrent,raw_onh_crop,57,18,54,3175
+concurrent,floor_perimetry,57,18,54,3175
+concurrent,floor_full_photo,57,18,54,3175
+concurrent,floor_onh_crop,57,18,54,3175

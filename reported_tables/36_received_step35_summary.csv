@@ -1,0 +1,15 @@
+cohort,method,mae,low,high
+full_cohort,persistence,3.5564,3.2273,3.915
+full_cohort,raw_perimetry,3.4846,3.1834,3.815
+full_cohort,raw_full_photo,3.5564,3.2273,3.915
+full_cohort,raw_onh_crop,3.5564,3.2273,3.915
+full_cohort,floor_perimetry,3.4847,3.1834,3.8154
+full_cohort,floor_full_photo,3.5564,3.2273,3.915
+full_cohort,floor_onh_crop,3.5564,3.2273,3.915
+concurrent,persistence,3.3159,2.7787,3.9045
+concurrent,raw_perimetry,3.3159,2.7787,3.9045
+concurrent,raw_full_photo,3.3159,2.7787,3.9045
+concurrent,raw_onh_crop,3.3159,2.7787,3.9045
+concurrent,floor_perimetry,3.3159,2.7787,3.9045
+concurrent,floor_full_photo,3.3159,2.7787,3.9045
+concurrent,floor_onh_crop,3.3159,2.7787,3.9045

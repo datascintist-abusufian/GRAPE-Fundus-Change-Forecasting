@@ -1,0 +1,5 @@
+﻿comparison,group_a,group_b,eyes_a,eyes_b,patients_a,patients_b,patients_in_both_groups,unique_patients_in_union
+forecast_vs_excluded,forecast,excluded,163,100,91,59,6,144
+registered_vs_other_forecast,registered,not_registered,64,99,39,59,7,91
+longitudinal_vs_no_pair,longitudinal,no_pair,80,83,48,47,4,91
+registration_pass_vs_failed,registered,registration_failed,64,16,39,15,6,48

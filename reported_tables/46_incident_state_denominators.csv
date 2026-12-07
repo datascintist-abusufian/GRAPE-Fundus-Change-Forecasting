@@ -1,0 +1,3 @@
+cohort,eyes,patients,visit3_measurable_cells,new_below_cells,eyes_with_new_below,patients_with_new_below,definition
+primary24m,58,34,3331,63,16,12,Target below reporting range at a visit3-measurable location; no clinical progression confirmation
+minimum24m,39,22,2256,46,8,6,Target below reporting range at a visit3-measurable location; no clinical progression confirmation
